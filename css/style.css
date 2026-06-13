@@ -1,0 +1,364 @@
+body {
+
+    font-family: "Poppins", sans-serif;
+
+}
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+
+    font-family: "Montserrat", sans-serif;
+}
+
+/* start home */
+#Home {
+
+    background-image: url(../imgs/bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: rgba(0, 0, 0, 0.6);
+    background-blend-mode: multiply;
+    background-attachment: fixed;
+}
+
+.btn-edit {
+    border: none;
+
+}
+
+#Home .icon-edit>div {
+    width: 40px;
+    height: 40px;
+    border: 2px solid rgba(0, 0, 0, .3);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, .4);
+}
+
+
+#Home .icon-edit a {
+    color: aliceblue;
+}
+
+
+
+/* end home */
+
+
+/* start about  */
+
+
+.about-img::after {
+    content: "";
+    width: 80%;
+    height: 80%;
+    background-image: url(../imgs/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+    left: -40px;
+    top: 100;
+    bottom: -40px;
+    z-index: -1;
+}
+
+.btn1 {
+    transition: all .5s;
+}
+
+.btn1:hover {
+    background-color: aliceblue !important;
+    color: black !important;
+}
+
+.btn2 {
+    transition: all .5s;
+}
+
+.btn2:hover {
+    background-color: black !important;
+    color: aliceblue !important;
+}
+
+/* end about */
+
+
+/* start services section */
+.decoration-services::after {
+    content: "";
+    position: absolute;
+    width: 20%;
+    height: 10%;
+    background-image: url(../imgs/dots.png);
+    background-repeat: repeat;
+    left: 40%;
+    bottom: 0px;
+
+}
+
+.services-icon {
+
+    width: 60px;
+    height: 60px;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f4f4;
+    transition: all .5s;
+
+}
+
+.effect:hover .services-icon {
+    background-color: black;
+    color: white;
+}
+
+/* end services section */
+
+/* start section work */
+
+.decoration-protfol::after {
+    content: "";
+    position: absolute;
+    width: 20%;
+    height: 10%;
+    background-image: url(../imgs/dots.png);
+    background-repeat: repeat;
+    left: 40%;
+    bottom: 0px;
+    z-index: -1;
+}
+
+.works-icon>div {
+
+    width: 40px;
+    height: 40px;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+
+}
+
+
+.works-icon :hover {
+    background-color: white;
+    color: black;
+}
+
+
+.works-icon {
+    position: absolute;
+
+}
+
+
+#Work ul button.active {
+    background-color: black;
+    color: white;
+}
+
+#Work ul button {
+    color: black;
+}
+
+#Work figcaption {
+    background-color: rgba(255, 255, 255, 0.850);
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    bottom: 5px;
+    opacity: 0;
+    transform: translateY(5px);
+    transition: all .5s;
+}
+
+#Work figure:hover figcaption {
+
+    opacity: 1;
+    transform: translateY(0px);
+
+}
+
+.works-icon {
+    transform: translatey(50px);
+    transition: all .5s;
+}
+
+#Work figure:hover .works-icon {
+    transform: translateY(40px);
+
+}
+
+.text-work {
+    transform: translatey(-10px);
+    transition: all .5s;
+}
+
+#Work figure:hover .text-work {
+    transform: translatey(0px);
+
+}
+
+/* end section work */
+
+/* start section clients */
+
+#clients .decoration-title::after {
+    content: "";
+    position: absolute;
+    width: 20%;
+    height: 10%;
+    background-image: url(../imgs/dots.png);
+    background-repeat: repeat;
+    left: 40%;
+    bottom: -5px;
+
+}
+
+.shronk {
+    max-width: 500px;
+}
+
+#clients .carousel-indicators {
+    position: static;
+}
+
+#clients button {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    margin-left: 20px;
+    background-color: black;
+}
+
+
+/* end section clients */
+
+
+
+
+/* start section team  */
+
+
+.decoraition-team::after {
+    content: "";
+    position: absolute;
+    width: 20%;
+    height: 10%;
+    background-image: url(../imgs/dots.png);
+    background-repeat: repeat;
+    left: 40%;
+    bottom: -5px;
+}
+
+.card-decoration {
+    border: none;
+}
+
+.team-icon>div {
+
+    width: 40px;
+    height: 40px;
+    border: 2px solid black;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+}
+
+.team-icon>div:hover {
+
+    background-color: white;
+    color: black;
+}
+
+.team-icon {
+    background-color: rgba(255, 255, 255, 0.850);
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    bottom: 5px;
+    opacity: 0;
+    transition: all .5s;
+    transform: scale(0.5, 0.5);
+}
+
+.card-edit:hover .team-icon {
+
+    opacity: 1;
+    transform: rotatey(180deg);
+
+}
+
+.img-hover img {
+    transition: all .5s;
+}
+
+.img-hover:hover img {
+    transform: scale(1.04);
+}
+
+
+/* end section team  */
+
+
+
+
+/* start section contact  */
+
+
+#Contact .decoraition-contact::after{
+    content: "";
+    position: absolute;
+    width: 20%;
+    height: 10%;
+    background-image: url(../imgs/dots.png);
+    background-repeat: repeat;
+    left: 40%;
+    bottom: -5px;
+   
+}
+
+
+#Contact .contact-icon{
+    width: 40px;
+    height: 40px;
+    border: 2px solid #f4f4f4;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:#f4f4f4;
+}
+
+.btn-contact{
+    background-color: black;
+    color: white;
+    font-size: 15px;
+    padding: 10px;
+    transition: all .5s;
+
+}
+
+.btn-contact:hover{
+
+    background-color: white;
+    color: black;
+}
+
+/* end section contact  */
